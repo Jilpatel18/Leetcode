@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Jilpatel18/Leetcode/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Jilpatel18/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0397-integer-replacement](https://github.com/Jilpatel18/Leetcode/tree/master/0397-integer-replacement) |
 | [1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k](https://github.com/Jilpatel18/Leetcode/tree/master/1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k) |
 | [1753-maximum-score-from-removing-stones](https://github.com/Jilpatel18/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 ## Binary Search
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Jilpatel18/Leetcode/tree/master/0191-number-of-1-bits) |
+| [0397-integer-replacement](https://github.com/Jilpatel18/Leetcode/tree/master/0397-integer-replacement) |
 ## Number Theory
 |  |
 | ------- |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Jilpatel18/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Jilpatel18/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jilpatel18/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0397-integer-replacement](https://github.com/Jilpatel18/Leetcode/tree/master/0397-integer-replacement) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Jilpatel18/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Tree
 |  |
@@ -288,4 +291,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1095-find-in-mountain-array](https://github.com/Jilpatel18/Leetcode/tree/master/1095-find-in-mountain-array) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/Jilpatel18/Leetcode/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
